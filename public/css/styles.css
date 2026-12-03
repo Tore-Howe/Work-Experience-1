@@ -755,6 +755,44 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1000px) {
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 32px;
+  .hero-media{
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  }
+  }
+
+
+
+ @media (max-width: 900px) {
+  .site-header--home .container,
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+}
+  .site-header--home nav {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .site-header--home .nav-links li {
+  flex-shrink: 0;
+  }
+
+  .site-header--home .nav-links {
+    row-gap: 12px;
+  }
+}
+
+  
+
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -774,6 +812,11 @@ img {
     margin-bottom: 64px;
   }
 
+  .playbook-grid{
+    display: flex;
+    flex-direction: column;
+  }
+
   .feature-row--reverse .feature-media {
     order: 0;
   }
@@ -790,6 +833,22 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+   .hero-inner {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .hero-media {
+    width: 100%;
+    max-width: 600px;
+    flex-shrink: 1;
+    align-self: center;
+  }
+
+  
+
+ 
 }
 
 @media (max-width: 480px) {
