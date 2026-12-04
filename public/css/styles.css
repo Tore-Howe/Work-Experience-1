@@ -655,6 +655,18 @@ img {
 
 /* Contact */
 
+/* HONEYPOT */
+.contact-form input.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/* HONEYPOT */
+
 .contact-layout {
   display: grid;
   grid-template-columns: 3fr 2fr;
